@@ -1,0 +1,55 @@
+PASS — Restricted storage warning shown
+PASS — Empty state starts at zero
+PASS — Empty participant name displays error
+PASS — Expense before participants displays error
+PASS — Sample trip total is ₹6,000
+PASS — headerAddExpense brings expense form into view
+PASS — listAddExpense brings expense form into view
+PASS — Green expense submission button is visible and enabled
+PASS — Sample balances correct
+PASS — Sample settlement contains three transfers
+PASS — Mark paid updates outstanding balance
+PASS — Undo paid restores outstanding balance
+PASS — Category filter works
+PASS — Select all selects four participants
+PASS — Select none clears selection
+PASS — Expense search filters records
+PASS — Manual CSV fallback visible
+PASS — CSV exports full trip even while filtered
+PASS — Report text can be selected
+PASS — PDF summary opens a visible preview
+PASS — Print button invokes browser printing
+PASS — Close PDF preview works
+PASS — Printable summary generated
+PASS — Duplicate expense ID rejected, case-insensitively
+PASS — Zero expense accepted without changing balances
+PASS — Payer excluded and odd paise allocated exactly
+PASS — Negative amount rejected
+PASS — No beneficiary rejected
+PASS — Sub-paise amount rejected
+PASS — Cancel expense editing restores add mode
+PASS — Editing expense recalculates totals
+PASS — Cancel delete preserves expense
+PASS — Deleting zero record updates count
+PASS — Referenced participant removal prevented
+PASS — Participant registration works
+PASS — Duplicate participant name rejected
+PASS — Cancel participant editing restores add mode
+PASS — Participant editing works
+PASS — Unused participant removal works
+PASS — 500 generated scenarios conserve paise and settle every balance
+PASS — Cancel reset preserves trip
+PASS — Reset returns to empty trip
+PASS — Cancel replacing sample trip works
+PASS — Confirm replacing sample trip works
+PASS — Cancel change preserves paid marks
+PASS — Confirmed change resets paid marks
+PASS — Mobile layout fits viewport
+PASS — 320px mobile layout fits viewport
+PASS — Actual CSV file download contains trip data
+PASS — Chromium produces printable PDF bytes
+PASS — No uncaught JavaScript errors
+
+51 checks passed.
+
+Testing scope: Embedded Chromium mode. Actual CSV download and PDF rendering verified; direct Firefox/Safari, localStorage persistence across reloads, and native print dialog not verified.
